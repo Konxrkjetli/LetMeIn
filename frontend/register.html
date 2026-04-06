@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LetMeIN - Register</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="base.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: { 
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#0f172a] text-slate-200 min-h-screen flex items-center justify-center font-sans py-12 selection:bg-cyan-500/30">
+
+    <div class="glass glass-card p-8 sm:p-10 rounded-2xl w-full max-w-lg mx-4 page-transition">
+        <div class="text-center mb-8">
+            <h1 class="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-indigo-400 mb-2">Resident Registration</h1>
+            <p class="text-slate-400">Join the LetMeIN Predictive Network</p>
+        </div>
+
+        <div id="registerErrorToast" class="hidden mb-4 p-3 rounded bg-red-500/20 border border-red-500/50 text-red-400 text-sm text-center"></div>
+
+        <form id="registerForm" class="space-y-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div class="space-y-2">
+                    <label for="regName" class="block text-sm font-medium text-slate-300">Full Name</label>
+                    <input type="text" id="regName" required placeholder="John Doe" class="w-full bg-[#0f172a] border border-slate-700 rounded-lg p-3 text-white focus:ring-1 focus:border-cyan-400 focus:ring-cyan-400 outline-none transition-all placeholder-slate-500" />
+                </div>
+                
+                <div class="space-y-2">
+                    <label for="regEmail" class="block text-sm font-medium text-slate-300">Email Address</label>
+                    <input type="email" id="regEmail" required placeholder="john@society.in" class="w-full bg-[#0f172a] border border-slate-700 rounded-lg p-3 text-white focus:ring-1 focus:border-cyan-400 focus:ring-cyan-400 outline-none transition-all placeholder-slate-500" />
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div class="space-y-2">
+                    <label for="regPassword" class="block text-sm font-medium text-slate-300">Password</label>
+                    <input type="password" id="regPassword" required placeholder="••••••••" class="w-full bg-[#0f172a] border border-slate-700 rounded-lg p-3 text-white focus:ring-1 focus:border-cyan-400 focus:ring-cyan-400 outline-none transition-all placeholder-slate-500" />
+                </div>
+
+                <div class="space-y-2">
+                    <label for="regFlat" class="block text-sm font-medium text-slate-300">Flat Number</label>
+                    <input type="text" id="regFlat" required placeholder="e.g. A-101" class="w-full bg-[#0f172a] border border-slate-700 rounded-lg p-3 text-white uppercase focus:ring-1 focus:border-cyan-400 focus:ring-cyan-400 outline-none transition-all placeholder-slate-500" />
+                </div>
+            </div>
+
+            <div class="space-y-2">
+                <label for="regLicense" class="block text-sm font-medium text-slate-300">Primary License Plate</label>
+                <input type="text" id="regLicense" required placeholder="e.g. MH12AB1234" class="w-full bg-[#0f172a] border border-slate-700 rounded-lg p-3 text-white uppercase focus:ring-1 focus:border-cyan-400 focus:ring-cyan-400 outline-none transition-all placeholder-slate-500" />
+            </div>
+
+            <button type="submit" class="btn-primary w-full mt-4" id="registerBtn">
+                Register Now
+            </button>
+        </form>
+
+        <div class="mt-6 text-center text-sm text-slate-400">
+            Already have an account? <a href="login.html" class="text-cyan-400 hover:text-cyan-300 font-medium transition-colors">Sign In</a>
+        </div>
+    </div>
+
+    <!-- Success Modal Overlay -->
+    <div id="successModal" class="hidden fixed inset-0 bg-slate-900/80 backdrop-blur-sm z-50 flex items-center justify-center">
+        <div class="bg-slate-800 border border-emerald-500/50 p-8 rounded-xl shadow-2xl text-center max-w-sm mx-4 transform scale-100 transition-all">
+            <div class="w-16 h-16 bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Registration Successful!</h3>
+            <p class="text-slate-400 text-sm mb-6">Welcome to LetMeIN. You will be redirected to the login page momentarily.</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

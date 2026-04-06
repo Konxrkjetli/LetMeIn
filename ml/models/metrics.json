@@ -1,0 +1,10 @@
+{
+  "knn": {
+    "f1_score": 0.4994,
+    "precision": 0.5
+  },
+  "logistic_regression": {
+    "f1_score": 0.4008,
+    "precision": 0.3124
+  }
+}

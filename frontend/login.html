@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LetMeIN - Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="base.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: { 
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#0f172a] text-slate-200 min-h-screen flex items-center justify-center font-sans">
+
+    <div class="glass p-8 sm:p-10 rounded-2xl w-full max-w-md mx-4 page-transition">
+        <div class="text-center mb-8">
+            <h1 class="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-indigo-400 mb-2">LetMeIN <span class="text-sm font-light text-slate-400">V3</span></h1>
+            <p class="text-slate-400">Sign in to access the Dashboard</p>
+        </div>
+
+        <div id="errorToast" class="hidden mb-4 p-3 rounded bg-red-500/20 border border-red-500/50 text-red-400 text-sm text-center"></div>
+
+        <form id="loginForm" class="space-y-6">
+            <div class="space-y-2">
+                <label for="email" class="block text-sm font-medium text-slate-300">Email Address</label>
+                <input type="email" id="email" required placeholder="you@society.in" class="w-full bg-[#0f172a] border border-slate-700 rounded-lg p-3 text-white focus:ring-1 focus:border-cyan-400 focus:ring-cyan-400 outline-none transition-all" />
+            </div>
+
+            <div class="space-y-2">
+                <div class="flex justify-between items-center">
+                    <label for="password" class="block text-sm font-medium text-slate-300">Password</label>
+                    <a href="#" onclick="alert('Please contact the society admin to reset your password.')" class="text-xs text-indigo-400 hover:text-indigo-300 transition-colors">Forgot Password?</a>
+                </div>
+                <input type="password" id="password" required placeholder="••••••••" class="w-full bg-[#0f172a] border border-slate-700 rounded-lg p-3 text-white focus:ring-1 focus:border-cyan-400 focus:ring-cyan-400 outline-none transition-all" />
+            </div>
+
+            <button type="submit" class="btn-primary w-full" id="loginBtn">
+                Sign In
+            </button>
+        </form>
+
+        <div class="mt-6 text-center text-sm text-slate-400">
+            New resident? <a href="register.html" class="text-cyan-400 hover:text-cyan-300 font-medium transition-colors">Create an account</a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

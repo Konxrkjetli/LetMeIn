@@ -1,0 +1,54 @@
+/* Custom Scrollbar for a premium aesthetic */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f172a; /* slate-900 */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155; /* slate-700 */
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #475569; /* slate-600 */
+}
+
+/* Glassmorphism utility for consistency */
+.glass {
+    background: rgba(30, 41, 59, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Elegant text selection */
+::selection {
+    background-color: #3b82f6; /* blue-500 */
+    color: white;
+}
+
+/* Neon Orange violation bar */
+.neon-orange-bar {
+    background: linear-gradient(90deg, #f97316, #fb923c, #f97316);
+    background-size: 200% 100%;
+    animation: neonShift 1.5s ease-in-out infinite;
+}
+
+@keyframes neonShift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+/* Neon Orange card glow */
+.neon-orange-glow {
+    box-shadow: 0 0 15px rgba(249, 115, 22, 0.3), 0 0 30px rgba(249, 115, 22, 0.1);
+}
+
+/* Chart container responsive fix */
+#forecastChart {
+    min-height: 250px;
+}
